@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BD TOURNAMENT - Free Fire</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{background:#0b0b15;color:white}
+.hero{background:linear-gradient(135deg,#ff0055,#ff9900);padding:40px 20px;text-align:center;border-radius:0 0 30px 30px}
+.hero h1{font-size:42px;letter-spacing:2px}
+.hero p{margin-top:10px;font-size:18px}
+.badge{display:inline-block;background:white;color:#ff0055;padding:6px 14px;border-radius:20px;font-weight:bold;margin-top:15px}
+.container{padding:20px;max-width:600px;margin:auto}
+.card{background:#1a1a2e;padding:20px;border-radius:20px;margin-bottom:15px;border:1px solid #333}
+.card h2{color:#ffcc00;margin-bottom:10px}
+.row{display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px dashed #333}
+.row b{color:#ff9900}
+input,select{width:100%;padding:13px;margin:8px 0;border-radius:12px;border:none;outline:none;background:#2a2a40;color:white;font-size:16px}
+.btn{width:100%;padding:15px;background:#25D366;color:white;font-size:19px;font-weight:bold;border:none;border-radius:15px;cursor:pointer;margin-top:10px}
+.btn2{background:#ff0055}
+.prize{text-align:center;font-size:22px}
+.prize span{font-size:38px;color:#ffcc00;font-weight:bold}
+.rules li{margin:8px 0;margin-left:18px}
+.footer{text-align:center;padding:20px;color:#888;font-size:13px}
+</style>
+</head>
+<body>
+<div class="hero">
+  <p>🔥 FREE FIRE 🔥</p>
+  <h1>BD TOURNAMENT</h1>
+  <p>বাংলাদেশের সেরা প্লেয়ারদের লড়াই</p>
+  <div class="badge">⚡ LIVE REGISTRATION চলছে ⚡</div>
+</div>
+<div class="container">
+  <div class="card">
+    <h2>🏆 টুর্নামেন্ট ডিটেইলস</h2>
+    <div class="row"><span>🎮 গেম</span><b>Free Fire MAX</b></div>
+    <div class="row"><span>👥 মোড</span><b>3 Map - Squad</b></div>
+    <div class="row"><span>📅 তারিখ</span><b>প্রতি দিন</b></div>
+    <div class="row"><span>⏰ সময়</span><b>রাত ৮:০০ টা</b></div>
+    <div class="row"><span>💰 এন্ট্রি ফি</span><b>20 টাকা / টিম</b></div>
+    <div class="row"><span>🎁 মোট প্রাইজ</span><b>200 টাকা</b></div>
+  </div>
+  <div class="card"><div class="prize">🏆 WINNER PRIZE 🏆<br><span>৳ 500</span><br>1st - 500৳ | 2nd - 300৳ | 3rd - 200৳</div></div>
+  <div class="card">
+    <h2>📝 রেজিস্ট্রেশন করো</h2>
+    <input id="team" placeholder="টিমের নাম লেখো">
+    <input id="name" placeholder="তোমার Free Fire নাম (IGN)">
+    <input id="uid" placeholder="তোমার Free Fire UID">
+    <input id="phone" placeholder="তোমার WhatsApp / bKash নাম্বার">
+    <select id="slot"><option>স্লট সিলেক্ট করো</option><option>Slot 12 - রাত ৮টা</option><option>Slot 12 - রাত ৯টা</option></select>
+    <button class="btn" onclick="register()">✅ WhatsApp এ রেজিস্টার করো</button>
+  </div>
+  <div class="card"><h2>📜 নিয়মাবলী</h2><ul class="rules"><li>হ্যাক / মোড মেনু ব্যবহার করলে সাথে সাথে ব্যান</li><li>সময়মতো রুমে না ঢুকলে স্লট বাতিল</li><li>এন্ট্রি ফি bKash / Nagad এ পাঠাতে হবে</li><li>রুম ID আর পাসওয়ার্ড ম্যাচের ১০ মিনিট আগে দেওয়া হবে</li></ul></div>
+  <a href="https://wa.me/8801972796329" style="text-decoration:none"><button class="btn btn2">💬 WhatsApp এ যোগাযোগ করো</button></a>
+</div>
+<div class="footer">© 2026 BD TOURNAMENT | Made for Free Fire Players in Bangladesh</div>
+<script>
+function register(){
+  let team=document.getElementById('team').value;
+  let name=document.getElementById('name').value;
+  let uid=document.getElementById('uid').value;
+  let phone=document.getElementById('phone').value;
+  let slot=document.getElementById('slot').value;
+  if(!team||!name||!uid){alert('সব ঘর পূরণ করো ভাই!');return;}
+  let msg="🔥 BD TOURNAMENT REGISTRATION 🔥%0A%0Aটিম: "+team+"%0AIGN: "+name+"%0AUID: "+uid+"%0Aনাম্বার: "+phone+"%0Aস্লট: "+slot;
+  window.open("https://wa.me/8801972796329?text="+msg);
+}
+</script>
+</body>
+</html>
